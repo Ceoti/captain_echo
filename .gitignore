@@ -1,0 +1,110 @@
+# Captain Echo - Git Ignore Configuration
+# Updated: 2025-11-22 (Jenkins Webhook Test)
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Build outputs
+build/
+out/
+target/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Temporary files
+*.tmp
+*.temp
+tmp/
+temp/
+
+# OS generated files
+Thumbs.db
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Java
+*.class
+*.jar
+*.war
+*.ear
+.gradle/
+build/
+
+# Spring Boot
+application.properties
+application-*.properties
+!application.yml
+!application-example.yml
+!application-example.properties
+application-dev.yml
+application-prod.yml
+application-test.yml
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Coverage reports
+coverage/
+*.lcov
+.nyc_output
+
+# Claude Code
+CLAUDE.md
+SETUP.md
+nextwork.md
+.claude/
+
+# Serena
+.serena/
+
+# SSL Certificates (Security - Never commit private keys!)
+*.pem
+*.key
+*.crt
+*.csr
+infrastructure/nginx/ssl/
